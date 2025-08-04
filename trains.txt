@@ -1,0 +1,4 @@
+101|Suborno Express|Dhaka|Chittagong|07:00 AM|01:20 PM|60
+202|Parabat Express|Dhaka|Sylhet|06:30 AM|01:00 PM|50
+303|Silk City Express|Dhaka|Rajshahi|02:45 PM|09:00 PM|55
+404|Sundarban Express|Dhaka|Khulna|08:15 PM|06:20 AM|40
